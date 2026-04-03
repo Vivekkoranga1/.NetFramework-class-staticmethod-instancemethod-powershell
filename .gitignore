@@ -1,0 +1,8 @@
+.vscode/
+*.log
+bin/
+obj/
+out/
+.env
+.DS_Store
+Thumbs.db
